@@ -1,4 +1,4 @@
-# ietf
+# ietf-publications
 
 Shared root namespace for IETF specifications.
 
@@ -8,8 +8,8 @@ Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence),
 
 ## Install
 
-- `.package(url: "https://github.com/rule-codes/ietf", branch: "main")`
-- `.product(name: "IETF", package: "ietf")`
+- `.package(url: "https://github.com/rule-codes/ietf-publications", branch: "main")`
+- `.product(name: "IETF", package: "ietf-publications")`
 
 ## Products
 
